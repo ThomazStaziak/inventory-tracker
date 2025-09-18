@@ -68,6 +68,8 @@ const ModalForm: React.FC<SupplierFormProps> = ({open, handleClose, supplier, re
       resetState(true);
       setLoading(false);
     } catch (error: any) {
+      setLoading(false);
+
       if (error.response) {
         toast.error(error.response.data.error);
       }
